@@ -1,0 +1,22 @@
+# Детерминированные окончания строк для всех платформ.
+# Подавляет предупреждения LF/CRLF и не зависит от core.autocrlf на машине.
+
+# По умолчанию: нормализовать к LF в репозитории.
+* text=auto eol=lf
+
+# Go и shell-скрипты обязаны быть с LF.
+*.go    text eol=lf
+*.sh    text eol=lf
+*.mod   text eol=lf
+*.sum   text eol=lf
+*.md    text eol=lf
+
+# PowerShell нативно работает с CRLF на Windows.
+*.ps1   text eol=crlf
+
+# Бинарные файлы не трогать.
+*.exe   binary
+*.dll   binary
+*.so    binary
+*.dylib binary
+*.png   binary
